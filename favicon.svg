@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="fBg" x1="32" y1="2" x2="32" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#232F3E"/>
+      <stop offset="100%" stop-color="#131921"/>
+    </linearGradient>
+    <radialGradient id="fBall" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFD27D"/>
+      <stop offset="48%" stop-color="#FF9900"/>
+      <stop offset="100%" stop-color="#B85200"/>
+    </radialGradient>
+    <linearGradient id="fWhistle" x1="28" y1="36" x2="56" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2BD"/>
+      <stop offset="55%" stop-color="#FFB838"/>
+      <stop offset="100%" stop-color="#CC6A00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- High-Contrast Rounded Navy Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#fBg)" stroke="#DDF4FF" stroke-width="3"/>
+
+  <!-- Top Snow Cap on Badge -->
+  <path d="M12 8 Q32 2 52 8 Q45 13 38 9 Q32 14 26 9 Q19 13 12 8 Z" fill="#FFFFFF"/>
+
+  <!-- Bold Football -->
+  <circle cx="30" cy="34" r="17" fill="url(#fBall)" stroke="#FFFFFF" stroke-width="1.8"/>
+  <polygon points="30,26 36.5,30.8 34,38.5 26,38.5 23.5,30.8" fill="#FFFFFF"/>
+  <path d="M30 26 V17 M36.5 30.8 L46 27 M34 38.5 L40 48 M26 38.5 L20 48 M23.5 30.8 L14 27"
+        stroke="#632900" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Bold Whistle Accent -->
+  <path d="M29 45 L42 34 C45 31.5 49.5 32 52 34.5 L56 39 C59 42.5 58.5 48 54.5 51.5 C50.5 54.5 44.5 54 41.5 50.5 L35.5 53 L29 45 Z"
+        fill="url(#fWhistle)" stroke="#4F2200" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="48.5" cy="43.5" r="4.5" fill="#FFBE42" stroke="#FFF4C8" stroke-width="1.2"/>
+
+  <!-- Crisp Snowflake Detail (Top-Left) -->
+  <g transform="translate(12 16)" stroke="#DDF4FF" stroke-width="1.7" stroke-linecap="round">
+    <line x1="0" y1="-4.5" x2="0" y2="4.5"/>
+    <line x1="-4" y1="-2.2" x2="4" y2="2.2"/>
+    <line x1="-4" y1="2.2" x2="4" y2="-2.2"/>
+  </g>
+</svg>

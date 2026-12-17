@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="mShieldBg" x1="64" y1="8" x2="64" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#232F3E"/>
+      <stop offset="100%" stop-color="#131921"/>
+    </linearGradient>
+    <linearGradient id="mRim" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#DDF4FF"/>
+      <stop offset="100%" stop-color="#8FC5E6"/>
+    </linearGradient>
+    <radialGradient id="mBall" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFD07B"/>
+      <stop offset="45%" stop-color="#FF9900"/>
+      <stop offset="100%" stop-color="#A84A00"/>
+    </radialGradient>
+    <linearGradient id="mWhistle" x1="58" y1="74" x2="104" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0B8"/>
+      <stop offset="50%" stop-color="#FFB838"/>
+      <stop offset="100%" stop-color="#C96400"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shield Base -->
+  <path d="M64 8 L112 22 V60 C112 91 90 112 64 122 C38 112 16 91 16 60 V22 L64 8 Z"
+        fill="url(#mShieldBg)" stroke="url(#mRim)" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Snow Crest -->
+  <path d="M20 24 L64 10 L108 24 C102 30 92 31 84 27 C76 33 67 31 64 26 C61 31 52 33 44 27 C36 31 26 30 20 24 Z"
+        fill="#FFFFFF"/>
+
+  <!-- Football -->
+  <circle cx="59" cy="63" r="30" fill="url(#mBall)" stroke="#DDF4FF" stroke-width="2"/>
+  <polygon points="59,51 69,58 65,70 53,70 49,58" fill="#FFFFFF" fill-opacity="0.92"/>
+  <path d="M59 51 V34 M69 58 L87 51 M65 70 L76 86 M53 70 L42 86 M49 58 L31 51"
+        stroke="#6B2D00" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M36 42 Q59 29 82 42 Q71 47 59 42 Q47 47 36 42 Z" fill="#FFFFFF" fill-opacity="0.9"/>
+
+  <!-- Simplified Whistle Foreground -->
+  <path d="M58 84 L79 65 C84 61 91 62 95 66 L103 75 C108 81 107 90 100 96 C94 101 84 100 79 94 L69 98 L58 84 Z"
+        fill="url(#mWhistle)" stroke="#6B3000" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="91" cy="83" r="7.5" fill="#FFB838" stroke="#FFF2C2" stroke-width="1.5"/>
+
+  <!-- Top-Left Snowflake Accent -->
+  <g transform="translate(30 38)" stroke="#DDF4FF" stroke-width="2.2" stroke-linecap="round">
+    <line x1="0" y1="-7" x2="0" y2="7"/>
+    <line x1="-6" y1="-3.5" x2="6" y2="3.5"/>
+    <line x1="-6" y1="3.5" x2="6" y2="-3.5"/>
+  </g>
+</svg>

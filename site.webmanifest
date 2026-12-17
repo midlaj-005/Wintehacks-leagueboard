@@ -1,0 +1,30 @@
+{
+  "theme_color": "#131921",
+  "name": "Amazon Winter Hacks — OSL Tournament Hub",
+  "display": "standalone",
+  "short_name": "OSL Winter",
+  "background_color": "#EAF6FC",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/favicon.svg?v=winter2026",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "type": "image/png",
+      "sizes": "192x192",
+      "src": "/favicon.png?v=winter2026"
+    },
+    {
+      "type": "image/png",
+      "sizes": "512x512",
+      "src": "/icon-512.png?v=winter2026"
+    },
+    {
+      "type": "image/png",
+      "sizes": "180x180",
+      "src": "/apple-touch-icon.png?v=winter2026"
+    }
+  ]
+}
